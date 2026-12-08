@@ -36,6 +36,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Flowmap.blue](https://flowmap.blue/) — Create interactive maps of movements and flows between locations.
 - [Datawrapper Maps](https://www.datawrapper.de/maps) — Create and publish choropleth and symbol maps for data journalism and communication.
 - [Flourish](https://flourish.studio/) — Build interactive maps, animations, and data stories without writing code.
+- [World Geography Data Atlases](https://world-geography.com/world-data/) — Free interactive Equal Earth choropleth atlases across 14 global datasets with 1200x675 PNG map card export, Mercator true-size comparison, and companion CC BY 4.0 printable blank vector maps.
 
 ## Data Discovery & Download
 
