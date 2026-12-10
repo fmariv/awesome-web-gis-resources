@@ -117,6 +117,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Copernicus Browser](https://browser.dataspace.copernicus.eu/) — Search, visualize, and compare Copernicus satellite imagery.
 - [NASA Worldview](https://worldview.earthdata.nasa.gov/) — Explore global satellite imagery and near-real-time Earth observations.
 - [Google Earth Engine Timelapse](https://earthengine.google.com/timelapse/) — Visualize decades of global land-surface change.
+- [Historic Aerial View](https://historicaerialview.com/) — Browse historic aerial photographs from official archives (1924 onwards) with Landsat and Esri Wayback imagery, and compare two dates with a curtain slider.
 
 ### Training data and machine learning
 
