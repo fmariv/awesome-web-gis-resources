@@ -19,6 +19,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Coordinates, Spatial Indexing & Utilities](#coordinates-spatial-indexing--utilities)
 - [Basemaps, Tiles & Map Services](#basemaps-tiles--map-services)
 - [Geospatial APIs & Location Services](#geospatial-apis--location-services)
+- [Maps Gone Wild](#maps-gone-wild)
 - [Related developer-oriented resources](#related-developer-oriented-resources)
 
 ## Web GIS & Map Makers
@@ -156,6 +157,15 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Nominatim](https://nominatim.openstreetmap.org/ui/search.html) — Search and reverse-geocode OpenStreetMap locations through a public web interface.
 - [openrouteservice](https://openrouteservice.org/) — Routing, isochrone, and geospatial location services with online map tools.
 
+## Maps Gone Wild
+
+*Because not every map needs to solve a business problem.* A collection of creative, experimental, unusual, and inspiring Web GIS applications built by the geospatial community.
+
+- [No Stairs Please](https://nostairsplease.com/) — Interactive map and drive-time route planner for live-music venues in North America, with accessibility and logistical details.
+- [KoreAves](https://koreaves.com/gis/) — Interactive atlas of documented bird occurrence records across South Korea, with links to source evidence.
+- [Sounds of the Adriatic](https://sound.marespot.com/) — Interactive sound map of the Croatian coast featuring openly licensed field recordings.
+- [StoryRoute](https://storyroute.netlify.app/) — Explore places and plan routes through interactive maps and AI-generated audio stories.
+
 ## Related developer-oriented resources
 
 These existing resources are retained for reference but are **libraries or developer tooling rather than standalone browser applications**. New submissions should normally meet the browser-tool or ready-to-use-service criteria in [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -168,7 +178,7 @@ These existing resources are retained for reference but are **libraries or devel
 
 ## Contributing
 
-Have a useful Web GIS tool, public catalog, or map service to share? Read [CONTRIBUTING.md](CONTRIBUTING.md), check for duplicates, describe the resource's practical value, and disclose any affiliation.
+Have a useful Web GIS tool, public catalog, map service, or creative geospatial project to share? Read [CONTRIBUTING.md](CONTRIBUTING.md), check for duplicates, describe the resource's practical value, and disclose any affiliation.
 
 ## License
 
