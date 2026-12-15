@@ -26,7 +26,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 
 - [RustGIS Web](https://web.rustgis.app/) — Open-source GIS running in the browser, with mapping, data editing, and analysis tools.
 - [GeoLibre Web](https://web.geolibre.app/) — Cloud-native GIS workspace for exploring, styling, and processing geospatial datasets in the browser.
-- [GeoMap Suite](https://geomapsuite.com/) — 98 free browser-based map tools and printable blank maps (CC0), including a US map maker, radius, county, ZIP-code and distance tools with SVG/PNG/PDF downloads and no sign-up.
+- [GeoMap Suite](https://geomapsuite.com/) — Free browser-based mapping tools, geospatial utilities, and printable public-domain maps (CC0), with SVG, PNG and PDF downloads.
 - [Felt](https://felt.com/) — Collaborative web mapping and spatial data exploration platform.
 - [uMap](https://umap.openstreetmap.fr/) — Create and share interactive maps using OpenStreetMap basemaps.
 - [squidmaps](https://squidmaps.io/) — Free map maker for drawing or importing places, routes, and areas (CSV, GeoJSON), styling them, and sharing the map at a link.
