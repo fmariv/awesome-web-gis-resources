@@ -39,6 +39,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Datawrapper Maps](https://www.datawrapper.de/maps) — Create and publish choropleth and symbol maps for data journalism and communication.
 - [Flourish](https://flourish.studio/) — Build interactive maps, animations, and data stories without writing code.
 - [World Geography Data Atlases](https://world-geography.com/world-data/) — Free interactive Equal Earth choropleth atlases across 14 global datasets with 1200x675 PNG map card export, Mercator true-size comparison, and companion CC BY 4.0 printable blank vector maps.
+- [Pamcut](https://pamcut.com/en) — Browser editor for animated map videos with routes on real roads or flight arcs, places, highlighted regions, data columns and voice-over, exported as MP4, WebM or MOV.
 
 ## Data Discovery & Download
 
