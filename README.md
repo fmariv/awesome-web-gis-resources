@@ -32,6 +32,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [squidmaps](https://squidmaps.io/) — Free map maker for drawing or importing places, routes, and areas (CSV, GeoJSON), styling them, and sharing the map at a link.
 - [Instamaps (ICGC)](https://www.icgc.cat/en/Tools-and-viewers/Tools/Instamaps) — Free online map creation, customization, and publishing tool from the Cartographic and Geological Institute of Catalonia.
 - [CARTO](https://carto.com/) — Cloud-native location intelligence platform for geospatial analysis, data exploration, and map applications.
+- [TrueTool](https://truetool.dev/) — Free browser GIS tools for multi-stop route planning, delivery zone splitting, and satellite measurement of lawns, roofs and patios with material lists and printable quotes; no sign-up, data processed locally.
 
 ## Geospatial Visualization & Storytelling
 
