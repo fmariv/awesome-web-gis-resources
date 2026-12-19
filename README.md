@@ -158,6 +158,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Mapbase](https://mapbase.dev/) — Location registry API for coordinates, administrative locations, custom zones, hierarchies, and geometries.
 - [Nominatim](https://nominatim.openstreetmap.org/ui/search.html) — Search and reverse-geocode OpenStreetMap locations through a public web interface.
 - [openrouteservice](https://openrouteservice.org/) — Routing, isochrone, and geospatial location services with online map tools.
+- [Zornade API](https://zornade.com/api/) — Italian cadastral and geospatial API covering 88 million parcels, with geocoding, OMI valuations, risk layers and an MCP server; free tier with attribution and API key, plus a commercial licence for white-label use.
 
 ## Maps Gone Wild
 
