@@ -52,6 +52,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Overture Maps Explorer](https://explore.overturemaps.org/) — Inspect and download Overture's global buildings, places, transportation, and other map features.
 - [Geofabrik Downloads](https://download.geofabrik.de/) — Download regional OpenStreetMap extracts.
 - [geoBoundaries](https://www.geoboundaries.org/) — Discover and download openly licensed administrative boundaries.
+- [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) — Open RFC 7946 GeoJSON, CSV, JSON, and 14-row harvest calendar mapping Japan's 19 tea-growing prefectures from MAFF statistics (CC BY 4.0 / Japan PDL 1.0), with Leaflet, GeoPandas, and R `sf` loading examples.
 
 ## Cloud-Native Geospatial & Data Catalogs
 
