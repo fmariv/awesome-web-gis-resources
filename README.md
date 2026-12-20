@@ -145,6 +145,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [EPSG.io — Map](https://epsg.io/map#srs=4326&x=0.000000&y=0.000000&z=1&layer=streets) — Find locations on an interactive coordinate reference system map.
 - [LatLong](https://www.latlong.net/) — Find latitude and longitude for places.
 - [Bounding Box](https://boundingbox.klokantech.com/) — Select geographic bounding boxes on a map.
+- [CountyMapFinder](https://countymapfinder.com/) — Offline browser lookup for all 3,235 US counties, FIPS codes, coordinates, and multi-county ZIP splits with watermark-free SVG, PNG, and PDF exports.
 
 ## Basemaps, Tiles & Map Services
 
