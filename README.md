@@ -161,6 +161,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 
 ## Maps Gone Wild
 
+- [Masonic Atlas](https://masonicatlas.org) — Interactive 3D globe and maps of 14,390 lodge and Masonic-place listings worldwide, with hub pages, place profiles, and a meetings finder.
 *Because not every map needs to solve a business problem.* A collection of creative, experimental, unusual, and inspiring Web GIS applications built by the geospatial community.
 
 - [No Stairs Please](https://nostairsplease.com/) — Interactive map and drive-time route planner for live-music venues in North America, with accessibility and logistical details.
