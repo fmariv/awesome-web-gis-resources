@@ -74,6 +74,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Mapshaper](https://mapshaper.org/) — Edit, simplify, join, and convert vector data in the browser.
 - [geojson.io](https://geojson.io/#map=2/6.8/-19.3) — Draw and edit GeoJSON features directly on a map.
 - [MapTiler Vector Data Editor](https://www.maptiler.com/cloud/edit-geodata/) — Draw and edit vector map features online.
+- [Radius Canvas Geofence Map](https://radiuscanvas.com/geofence-map) — Draw a polygon boundary on a map, read its vertex coordinates, area and perimeter, and export it as GeoJSON, KML, CSV or PNG.
 
 ### File conversion and data validation
 
