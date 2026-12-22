@@ -167,6 +167,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [KoreAves](https://koreaves.com/gis/) — Interactive atlas of documented bird occurrence records across South Korea, with links to source evidence.
 - [Sounds of the Adriatic](https://sound.marespot.com/) — Interactive sound map of the Croatian coast featuring openly licensed field recordings.
 - [StoryRoute](https://storyroute.netlify.app/) — Explore places and plan routes through interactive maps and AI-generated audio stories.
+- [WorldRewind](https://worldrewind.com/) — Interactive history globe that shows the borders of each period in five-year steps, with short illustrated stories and printable maps by year.
 
 ## Related developer-oriented resources
 
