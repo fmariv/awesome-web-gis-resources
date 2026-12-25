@@ -74,6 +74,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Mapshaper](https://mapshaper.org/) — Edit, simplify, join, and convert vector data in the browser.
 - [geojson.io](https://geojson.io/#map=2/6.8/-19.3) — Draw and edit GeoJSON features directly on a map.
 - [MapTiler Vector Data Editor](https://www.maptiler.com/cloud/edit-geodata/) — Draw and edit vector map features online.
+- [Biking Network GPX Editor](https://biking.network/gpx/) — Trim, merge, split, and redraw GPS tracks on a map, with bike routing, an elevation profile, and export to GPX, TCX, and FIT.
 
 ### File conversion and data validation
 
