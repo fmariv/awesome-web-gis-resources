@@ -167,6 +167,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [KoreAves](https://koreaves.com/gis/) — Interactive atlas of documented bird occurrence records across South Korea, with links to source evidence.
 - [Sounds of the Adriatic](https://sound.marespot.com/) — Interactive sound map of the Croatian coast featuring openly licensed field recordings.
 - [StoryRoute](https://storyroute.netlify.app/) — Explore places and plan routes through interactive maps and AI-generated audio stories.
+- [Trip Globe](https://esim.feivora.com/en/globe/?ref=web-gis) — Night globe that lights up visited cities from photo locations, boarding-pass barcodes or a typed route, processed in the browser.
 
 ## Related developer-oriented resources
 
