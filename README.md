@@ -41,6 +41,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [Flourish](https://flourish.studio/) — Build interactive maps, animations, and data stories without writing code.
 - [World Geography Data Atlases](https://world-geography.com/world-data/) — Free interactive Equal Earth choropleth atlases across 14 global datasets with 1200x675 PNG map card export, Mercator true-size comparison, and companion CC BY 4.0 printable blank vector maps.
 - [Pamcut](https://pamcut.com/en) — Browser editor for animated map videos with routes on real roads or flight arcs, places, highlighted regions, data columns and voice-over, exported as MP4, WebM or MOV.
+- [Current Location](https://current-location.com/) — Explore geotagged Flickr and Wikimedia Commons photos, iNaturalist observations and Wikipedia landmarks near any place on an OpenStreetMap map, with search, radius and date filters.
 
 ## Data Discovery & Download
 
