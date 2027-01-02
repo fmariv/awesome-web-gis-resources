@@ -81,6 +81,7 @@ Inspired by [awesome-gis](https://github.com/sshuair/awesome-gis).
 - [GIS Toolbox](https://gis.taoliapp.com/) — Browser-based geospatial format conversion and coordinate tools.
 - [GeoJSONLint](https://geojsonlint.com/) — Validate GeoJSON syntax and geometry structure.
 - [GeoJSON antimeridian bbox point readback](https://kit.chcbz.net/tools/geojson-antimeridian-bbox-readback/) — Read a two-dimensional GeoJSON bounding box across the antimeridian and check whether one longitude/latitude point falls inside it, locally in the browser.
+- [PlotDossier GIS File Converter](https://plotdossier.com/en/tools/gis-file-converter) — Convert and validate Shapefile, DXF, GPX, KML and GeoJSON files locally in the browser, with free access and no sign-up.
 
 ## Cartography & Map Design
 
